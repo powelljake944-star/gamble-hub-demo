@@ -1,0 +1,6 @@
+# clone the empty repo
+git clone https://github.com/YOUR-USERNAME/gamble-hub-demo.git
+cd gamble-hub-demo
+
+# create folders (optional)
+mkdir assets
